@@ -10,6 +10,8 @@ This can occur if the app is already installed on the device and has a newer ver
 
 This is the result of your APK's minimum SDK requirements being newer than the device supports. To fix this issue, lower the SDK requirements or use a newer device.
 
+For Cordova, try setting the `android-minSdkVersion` preference in `config.xml` as listed in the [Cordova config docs](https://cordova.apache.org/docs/en/latest/config_ref/#preference).
+
 ### ERR_NO_CERTIFICATES
 
 This is likely the result of improper signing. Make sure your keystore is generated and configured correctly when building APKs. It originates from the INSTALL_PARSE_FAILED_NO_CERTIFICATES ADB error.
