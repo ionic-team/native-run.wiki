@@ -18,6 +18,10 @@ For Cordova, make sure to use the correct signing flags or use a `build.json` fi
 
 This means the target device doesn't have enough hard drive space to fit the app being deployed. To fix this issue, free up hard drive space on your device by clearing caches and uninstalling other apps.
 
+### ERR_SDK_PACKAGE_NOT_FOUND
+
+This means the Android SDK platform tools are not installed. Open Android Studio's SDK Manager and in SDK Tools tab search Android SDK Platform-Tools and install it
+
 ### ERR_VERSION_DOWNGRADE
 
 This can occur if the app is already installed on the device and has a newer version than the APK you're trying to deploy. To fix this issue, either increase the version of your app so that it is higher than the already installed version or completely uninstall the app from the device, then re-run native-run.
