@@ -22,6 +22,12 @@ This means the target device doesn't have enough hard drive space to fit the app
 
 This means the Android SDK platform tools are not installed. Open Android Studio's SDK Manager and in SDK Tools tab search Android SDK Platform-Tools and install it
 
+### ERR_UNSUITABLE_API_INSTALLATION
+
+You are using an Android SDK that is not supported by native-run. Please, let us know by creating a new issue https://github.com/ionic-team/native-run/issues.
+As workaround you can downgrade your installed Android SDK.
+Latest supported version is SDK 30.
+
 ### ERR_VERSION_DOWNGRADE
 
 This can occur if the app is already installed on the device and has a newer version than the APK you're trying to deploy. To fix this issue, either increase the version of your app so that it is higher than the already installed version or completely uninstall the app from the device, then re-run native-run.
