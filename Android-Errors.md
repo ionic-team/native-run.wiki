@@ -18,6 +18,10 @@ For Cordova, make sure to use the correct signing flags or use a `build.json` fi
 
 This means the target device doesn't have enough hard drive space to fit the app being deployed. To fix this issue, free up hard drive space on your device by clearing caches and uninstalling other apps.
 
+### ERR_SDK_NOT_FOUND
+
+This menas the Android SDK is not installed or can't be found. Make sure you have the Android SDK installed and a `ANDROID_SDK_ROOT` [environment variable](https://developer.android.com/studio/command-line/variables) configured that points to the sdk folder inside your Android folder.
+
 ### ERR_SDK_PACKAGE_NOT_FOUND
 
 This means the Android SDK platform tools are not installed. Open Android Studio's SDK Manager and in SDK Tools tab search Android SDK Platform-Tools and install it
