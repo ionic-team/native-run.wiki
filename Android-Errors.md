@@ -28,7 +28,13 @@ This means the Android SDK platform tools are not installed. Open Android Studio
 
 ### ERR_UNSUITABLE_API_INSTALLATION
 
+A suitable Android SDK API installation was not found. Use --sdk-info to reveal missing packages and other issues.
+Make sure you have downloaded the Android SDK and an emulator system image. 
+
+### ERR_UNSUPPORTED_API_LEVEL
+
 You are using an Android SDK that is not supported by native-run. Please, let us know by creating a new issue https://github.com/ionic-team/native-run/issues.
+
 As workaround you can downgrade your installed Android SDK.
 Latest supported version is SDK 30.
 
