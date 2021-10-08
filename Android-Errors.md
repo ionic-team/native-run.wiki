@@ -1,3 +1,7 @@
+If running native-run commands you find any error, try running again the same command with `--verbose` flag. That should provide more information about what's going on.
+
+This is the list of possible errors, if you get a different one, please, create a new issue on https://github.com/ionic-team/native-run/issues.
+
 ### ERR_INCOMPATIBLE_UPDATE
 
 This can occur if the app is already installed on the device and has a different signature than the APK you're trying to deploy. To fix this issue, completely uninstall the app from the device, then re-run native-run.
