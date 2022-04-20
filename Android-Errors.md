@@ -24,7 +24,7 @@ This means the target device doesn't have enough hard drive space to fit the app
 
 ### ERR_SDK_NOT_FOUND
 
-This menas the Android SDK is not installed or can't be found. Make sure you have the Android SDK installed and a `ANDROID_SDK_ROOT` [environment variable](https://developer.android.com/studio/command-line/variables) configured that points to the sdk folder inside your Android folder.
+This means the Android SDK is not installed or can't be found. Make sure you have the Android SDK installed and a `ANDROID_SDK_ROOT` [environment variable](https://developer.android.com/studio/command-line/variables) configured that points to the sdk folder inside your Android folder.
 
 ### ERR_SDK_PACKAGE_NOT_FOUND
 
