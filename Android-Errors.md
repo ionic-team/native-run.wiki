@@ -40,7 +40,7 @@ Make sure you have downloaded the Android SDK and an emulator system image.
 You are using an Android SDK that is not supported by native-run. Please, let us know by creating a new issue https://github.com/ionic-team/native-run/issues.
 
 As workaround you can downgrade your installed Android SDK.
-Latest supported version is SDK 31.
+Latest supported version is SDK 33.
 
 ### ERR_VERSION_DOWNGRADE
 
